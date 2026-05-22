@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<form xmlns="http://www.intellij.com/uidesigner/form/" version="1" bind-to-class="ventana">
+  <grid id="27dc6" binding="panel1" default-binding="true" layout-manager="GridLayoutManager" row-count="1" column-count="1" same-size-horizontally="false" same-size-vertically="false" hgap="-1" vgap="-1">
+    <margin top="0" left="0" bottom="0" right="0"/>
+    <constraints><xy x="20" y="20" width="900" height="600"/></constraints>
+    <properties/><border type="none"/>
+    <children>
+      <tabbedpane id="c4882" binding="Busquedasyordenamiento">
+        <constraints><grid row="0" column="0" row-span="1" col-span="1" vsize-policy="3" hsize-policy="3" anchor="0" fill="3" indent="0" use-parent-layout="false"><preferred-size width="200" height="200"/></grid></constraints>
+        <properties/><border type="none"/>
+        <children>
+          <grid id="547b0" binding="registro" layout-manager="GridLayoutManager" row-count="8" column-count="4" same-size-horizontally="false" same-size-vertically="false" hgap="-1" vgap="-1">
+            <margin top="10" left="10" bottom="10" right="10"/>
+            <constraints><tabbedpane title="registro"/></constraints>
+            <properties/><border type="none"/>
+            <children>
+              <component id="lbl1" class="javax.swing.JLabel"><constraints><grid row="0" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/></constraints><properties><text value="Código:"/></properties></component>
+              <component id="spinner1" class="javax.swing.JSpinner" binding="spinner1"><constraints><grid row="0" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="8" fill="1" indent="0" use-parent-layout="false"/></constraints><properties/></component>
+              <component id="lbl2" class="javax.swing.JLabel"><constraints><grid row="0" column="2" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/></constraints><properties><text value="Nombre:"/></properties></component>
+              <component id="textField1" class="javax.swing.JTextField" binding="textField1"><constraints><grid row="0" column="3" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="8" fill="1" indent="0" use-parent-layout="false"><preferred-size width="180" height="-1"/></grid></constraints><properties/></component>
+
+              <component id="lbl3" class="javax.swing.JLabel"><constraints><grid row="1" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/></constraints><properties><text value="Rango:"/></properties></component>
+              <component id="comboBox1" class="javax.swing.JComboBox" binding="comboBox1"><constraints><grid row="1" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="2" anchor="8" fill="1" indent="0" use-parent-layout="false"/></constraints><properties/></component>
+              <component id="lbl4" class="javax.swing.JLabel"><constraints><grid row="1" column="2" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/></constraints><properties><text value="Constelación:"/></properties></component>
+              <component id="textField2" class="javax.swing.JTextField" binding="textField2"><constraints><grid row="1" column="3" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="8" fill="1" indent="0" use-parent-layout="false"><preferred-size width="180" height="-1"/></grid></constraints><properties/></component>
+
+              <component id="lbl5" class="javax.swing.JLabel"><constraints><grid row="2" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/></constraints><properties><text value="Nivel de poder:"/></properties></component>
+              <component id="spinner2" class="javax.swing.JSpinner" binding="spinner2"><constraints><grid row="2" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="8" fill="1" indent="0" use-parent-layout="false"/></constraints><properties/></component>
+              <component id="lbl6" class="javax.swing.JLabel"><constraints><grid row="2" column="2" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/></constraints><properties><text value="Misión:"/></properties></component>
+              <component id="textField3" class="javax.swing.JTextField" binding="textField3"><constraints><grid row="2" column="3" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="8" fill="1" indent="0" use-parent-layout="false"><preferred-size width="180" height="-1"/></grid></constraints><properties/></component>
+
+              <component id="lbl7" class="javax.swing.JLabel"><constraints><grid row="3" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/></constraints><properties><text value="Dificultad:"/></properties></component>
+              <component id="spinner3" class="javax.swing.JSpinner" binding="spinner3"><constraints><grid row="3" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="8" fill="1" indent="0" use-parent-layout="false"/></constraints><properties/></component>
+              <component id="lbl8" class="javax.swing.JLabel"><constraints><grid row="3" column="2" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/></constraints><properties><text value="Recompensa:"/></properties></component>
+              <component id="textField4" class="javax.swing.JTextField" binding="textField4"><constraints><grid row="3" column="3" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="8" fill="1" indent="0" use-parent-layout="false"><preferred-size width="180" height="-1"/></grid></constraints><properties/></component>
+
+              <component id="agregarCaballeroButton" class="javax.swing.JButton" binding="agregarCaballeroButton"><constraints><grid row="4" column="0" row-span="1" col-span="2" vsize-policy="0" hsize-policy="3" anchor="0" fill="1" indent="0" use-parent-layout="false"/></constraints><properties><text value="Agregar caballero"/></properties></component>
+              <component id="modificarCaballeroButton" class="javax.swing.JButton" binding="modificarCaballeroButton"><constraints><grid row="4" column="2" row-span="1" col-span="2" vsize-policy="0" hsize-policy="3" anchor="0" fill="1" indent="0" use-parent-layout="false"/></constraints><properties><text value="Modificar por código"/></properties></component>
+              <component id="lbl9" class="javax.swing.JLabel"><constraints><grid row="5" column="0" row-span="1" col-span="4" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/></constraints><properties><text value="Caballeros registrados:"/></properties></component>
+              <scrollpane id="sp1"><constraints><grid row="6" column="0" row-span="1" col-span="4" vsize-policy="7" hsize-policy="7" anchor="0" fill="3" indent="0" use-parent-layout="false"><preferred-size width="-1" height="260"/></grid></constraints><properties/><border type="none"/><children>
+                <component id="textArea1" class="javax.swing.JTextArea" binding="textArea1"><constraints/><properties/></component>
+              </children></scrollpane>
+              <vspacer id="v1"><constraints><grid row="7" column="0" row-span="1" col-span="4" vsize-policy="6" hsize-policy="1" anchor="0" fill="2" indent="0" use-parent-layout="false"/></constraints></vspacer>
+            </children>
+          </grid>
+
+          <grid id="busq" binding="Busquedas" layout-manager="GridLayoutManager" row-count="7" column-count="3" same-size-horizontally="false" same-size-vertically="false" hgap="-1" vgap="-1">
+            <margin top="10" left="10" bottom="10" right="10"/>
+            <constraints><tabbedpane title="búsquedas y ordenamiento"/></constraints>
+            <properties/><border type="none"/>
+            <children>
+              <component id="lbl10" class="javax.swing.JLabel"><constraints><grid row="0" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/></constraints><properties><text value="Buscar por nombre:"/></properties></component>
+              <component id="textPane3" class="javax.swing.JTextPane" binding="textPane3"><constraints><grid row="0" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="8" fill="1" indent="0" use-parent-layout="false"><preferred-size width="180" height="30"/></grid></constraints><properties/></component>
+              <component id="buscarPorNombreButton" class="javax.swing.JButton" binding="buscarPorNombreButton"><constraints><grid row="0" column="2" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="1" indent="0" use-parent-layout="false"/></constraints><properties><text value="Buscar por nombre"/></properties></component>
+
+              <component id="lbl11" class="javax.swing.JLabel"><constraints><grid row="1" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/></constraints><properties><text value="Buscar por código:"/></properties></component>
+              <component id="textPane4" class="javax.swing.JTextPane" binding="textPane4"><constraints><grid row="1" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="8" fill="1" indent="0" use-parent-layout="false"><preferred-size width="180" height="30"/></grid></constraints><properties/></component>
+              <component id="buscarPorCodigoButton" class="javax.swing.JButton" binding="buscarPorCodigoButton"><constraints><grid row="1" column="2" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="1" indent="0" use-parent-layout="false"/></constraints><properties><text value="Buscar por código"/></properties></component>
+
+              <component id="ordenarPorPoderDescendenteButton" class="javax.swing.JButton" binding="ordenarPorPoderDescendenteButton"><constraints><grid row="2" column="0" row-span="1" col-span="3" vsize-policy="0" hsize-policy="3" anchor="0" fill="1" indent="0" use-parent-layout="false"/></constraints><properties><text value="Ordenar por poder descendente"/></properties></component>
+
+              <component id="lblBorrar" class="javax.swing.JLabel"><constraints><grid row="3" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/></constraints><properties><text value="Borrar:"/></properties></component>
+              <component id="lblBorrarAyuda" class="javax.swing.JLabel"><constraints><grid row="3" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/></constraints><properties><text value="Usa nombre o código"/></properties></component>
+              <component id="borrarCaballeroButton" class="javax.swing.JButton" binding="borrarCaballeroButton"><constraints><grid row="3" column="2" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="1" indent="0" use-parent-layout="false"/></constraints><properties><text value="Borrar por código o nombre"/></properties></component>
+              <component id="lbl12" class="javax.swing.JLabel"><constraints><grid row="4" column="0" row-span="1" col-span="3" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/></constraints><properties><text value="Resultado:"/></properties></component>
+              <scrollpane id="sp2"><constraints><grid row="5" column="0" row-span="1" col-span="3" vsize-policy="7" hsize-policy="7" anchor="0" fill="3" indent="0" use-parent-layout="false"><preferred-size width="-1" height="330"/></grid></constraints><properties/><border type="none"/><children>
+                <component id="textArea2" class="javax.swing.JTextArea" binding="textArea2"><constraints/><properties/></component>
+              </children></scrollpane>
+              <vspacer id="v2"><constraints><grid row="6" column="0" row-span="1" col-span="3" vsize-policy="6" hsize-policy="1" anchor="0" fill="2" indent="0" use-parent-layout="false"/></constraints></vspacer>
+            </children>
+          </grid>
+
+          <grid id="rec" binding="Recursividad" layout-manager="GridLayoutManager" row-count="7" column-count="3" same-size-horizontally="false" same-size-vertically="false" hgap="-1" vgap="-1">
+            <margin top="10" left="10" bottom="10" right="10"/>
+            <constraints><tabbedpane title="recursividad e informe"/></constraints>
+            <properties/><border type="none"/>
+            <children>
+              <component id="buscarCaballeroMasPoderosoButton" class="javax.swing.JButton" binding="buscarCaballeroMasPoderosoButton"><constraints><grid row="0" column="0" row-span="1" col-span="3" vsize-policy="0" hsize-policy="3" anchor="0" fill="1" indent="0" use-parent-layout="false"/></constraints><properties><text value="Buscar caballero más poderoso"/></properties></component>
+              <scrollpane id="sp3"><constraints><grid row="1" column="0" row-span="1" col-span="3" vsize-policy="7" hsize-policy="7" anchor="0" fill="3" indent="0" use-parent-layout="false"><preferred-size width="-1" height="100"/></grid></constraints><properties/><border type="none"/><children>
+                <component id="textArea3" class="javax.swing.JTextArea" binding="textArea3"><constraints/><properties/></component>
+              </children></scrollpane>
+              <component id="lbl13" class="javax.swing.JLabel"><constraints><grid row="2" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/></constraints><properties><text value="Rango:"/></properties></component>
+              <component id="comboBox2" class="javax.swing.JComboBox" binding="comboBox2"><constraints><grid row="2" column="1" row-span="1" col-span="2" vsize-policy="0" hsize-policy="2" anchor="8" fill="1" indent="0" use-parent-layout="false"/></constraints><properties/></component>
+              <component id="contarCaballerosButton" class="javax.swing.JButton" binding="contarCaballerosButton"><constraints><grid row="3" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="1" indent="0" use-parent-layout="false"/></constraints><properties><text value="Contar caballeros"/></properties></component>
+              <component id="sumarRecompensaButton" class="javax.swing.JButton" binding="sumarRecompensaButton"><constraints><grid row="3" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="1" indent="0" use-parent-layout="false"/></constraints><properties><text value="Sumar recompensa"/></properties></component>
+              <component id="generarInformeButton" class="javax.swing.JButton" binding="generarInformeButton"><constraints><grid row="3" column="2" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="1" indent="0" use-parent-layout="false"/></constraints><properties><text value="Generar informe"/></properties></component>
+              <component id="lbl14" class="javax.swing.JLabel"><constraints><grid row="4" column="0" row-span="1" col-span="3" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/></constraints><properties><text value="Resultado:"/></properties></component>
+              <scrollpane id="sp4"><constraints><grid row="5" column="0" row-span="1" col-span="3" vsize-policy="7" hsize-policy="7" anchor="0" fill="3" indent="0" use-parent-layout="false"><preferred-size width="-1" height="260"/></grid></constraints><properties/><border type="none"/><children>
+                <component id="textArea6" class="javax.swing.JTextArea" binding="textArea6"><constraints/><properties/></component>
+              </children></scrollpane>
+              <vspacer id="v3"><constraints><grid row="6" column="0" row-span="1" col-span="3" vsize-policy="6" hsize-policy="1" anchor="0" fill="2" indent="0" use-parent-layout="false"/></constraints></vspacer>
+            </children>
+          </grid>
+        </children>
+      </tabbedpane>
+    </children>
+  </grid>
+</form>
